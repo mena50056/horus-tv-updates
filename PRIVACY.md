@@ -1,6 +1,6 @@
 # Horus TV privacy policy
 
-This policy covers the packaged Horus TV 1.0.0 player for LG webOS TV. You can try the included video without creating an account or entering provider details.
+This policy covers versions 1.0.0 and 1.0.1 of the packaged Horus TV player for LG webOS TV. You can try the included video without creating an account or entering provider details.
 
 ## What stays on your TV
 
@@ -14,7 +14,7 @@ Horus TV saves the accounts you add on the TV. These entries may contain a displ
 
 ## Your choices
 
-You can use the local sample without adding an external source. Only enter details for providers you trust and are authorized to use. People with access to your TV may be able to use saved accounts.
+You can use the local sample without adding an external source. Only enter details for providers you trust and are authorized to use. Version 1.0.1 accepts both HTTPS and HTTP source addresses. Use HTTPS when available. HTTP does not encrypt the information sent to the provider, which can include your username, password or playlist access code. People with access to your TV may be able to use saved accounts.
 
 To remove a saved account, open the account, go to Settings, select Remove account and confirm. To change its details, remove it and add it again. Removing an account does not cancel a subscription or erase records held by your provider. Other local data, including preferences or viewing records, may remain until the TV clears the app's storage. Contact your provider about the information it holds.
 
